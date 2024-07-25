@@ -1,0 +1,10 @@
+/.venv/
+/data/
+/tableau/data/forecast_eval.csv
+/.tmp/
+/report.md
+__pycache__/
+/.pytest_cache/
+/.ruff_cache/
+*.egg-info/
+/dist/
