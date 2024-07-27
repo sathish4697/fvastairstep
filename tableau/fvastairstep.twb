@@ -1,0 +1,1006 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<workbook original-version="18.1" source-build="2024.1.0 (20241.24.0301.1327)" source-platform="mac" version="18.1" xmlns:user="http://www.tableausoftware.com/xml/user">
+  <preferences />
+  <datasources>
+    <datasource caption="forecast_eval" inline="true" name="federated.b8ada255d3418a5e1bb93a45f6178c" version="18.1">
+      <connection class="federated">
+        <named-connections>
+          <named-connection caption="data" name="textscan.b8ada255d3418a5e1bb93a45f6178c">
+            <connection class="textscan" directory="data" filename="forecast_eval.csv" password="" server="" />
+          </named-connection>
+        </named-connections>
+        <relation connection="textscan.b8ada255d3418a5e1bb93a45f6178c" name="forecast_eval.csv" table="[forecast_eval#csv]" type="table">
+          <columns character-set="UTF-8" header="yes" locale="en_US" separator=",">
+            <column datatype="string" name="sku" ordinal="0" />
+            <column datatype="string" name="family" ordinal="1" />
+            <column datatype="string" name="customer" ordinal="2" />
+            <column datatype="integer" name="key_account" ordinal="3" />
+            <column datatype="integer" name="target_week" ordinal="4" />
+            <column datatype="integer" name="promo" ordinal="5" />
+            <column datatype="integer" name="lag" ordinal="6" />
+            <column datatype="string" name="step" ordinal="7" />
+            <column datatype="integer" name="step_order" ordinal="8" />
+            <column datatype="integer" name="creation_week" ordinal="9" />
+            <column datatype="real" name="actual" ordinal="10" />
+            <column datatype="real" name="forecast" ordinal="11" />
+            <column datatype="real" name="error" ordinal="12" />
+            <column datatype="real" name="abs_error" ordinal="13" />
+            <column datatype="real" name="prior_abs_error" ordinal="14" />
+            <column datatype="real" name="naive_abs_error" ordinal="15" />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class="column">
+            <remote-name>sku</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[sku]</local-name>
+            <parent-name>[forecast_eval.csv]</parent-name>
+            <remote-alias>sku</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>family</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[family]</local-name>
+            <parent-name>[forecast_eval.csv]</parent-name>
+            <remote-alias>family</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>customer</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[customer]</local-name>
+            <parent-name>[forecast_eval.csv]</parent-name>
+            <remote-alias>customer</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>key_account</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[key_account]</local-name>
+            <parent-name>[forecast_eval.csv]</parent-name>
+            <remote-alias>key_account</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>target_week</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[target_week]</local-name>
+            <parent-name>[forecast_eval.csv]</parent-name>
+            <remote-alias>target_week</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>promo</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[promo]</local-name>
+            <parent-name>[forecast_eval.csv]</parent-name>
+            <remote-alias>promo</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>lag</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[lag]</local-name>
+            <parent-name>[forecast_eval.csv]</parent-name>
+            <remote-alias>lag</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>step</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[step]</local-name>
+            <parent-name>[forecast_eval.csv]</parent-name>
+            <remote-alias>step</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>step_order</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[step_order]</local-name>
+            <parent-name>[forecast_eval.csv]</parent-name>
+            <remote-alias>step_order</remote-alias>
+            <ordinal>8</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>creation_week</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[creation_week]</local-name>
+            <parent-name>[forecast_eval.csv]</parent-name>
+            <remote-alias>creation_week</remote-alias>
+            <ordinal>9</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>actual</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[actual]</local-name>
+            <parent-name>[forecast_eval.csv]</parent-name>
+            <remote-alias>actual</remote-alias>
+            <ordinal>10</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>forecast</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[forecast]</local-name>
+            <parent-name>[forecast_eval.csv]</parent-name>
+            <remote-alias>forecast</remote-alias>
+            <ordinal>11</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>error</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[error]</local-name>
+            <parent-name>[forecast_eval.csv]</parent-name>
+            <remote-alias>error</remote-alias>
+            <ordinal>12</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>abs_error</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[abs_error]</local-name>
+            <parent-name>[forecast_eval.csv]</parent-name>
+            <remote-alias>abs_error</remote-alias>
+            <ordinal>13</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>prior_abs_error</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[prior_abs_error]</local-name>
+            <parent-name>[forecast_eval.csv]</parent-name>
+            <remote-alias>prior_abs_error</remote-alias>
+            <ordinal>14</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>naive_abs_error</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[naive_abs_error]</local-name>
+            <parent-name>[forecast_eval.csv]</parent-name>
+            <remote-alias>naive_abs_error</remote-alias>
+            <ordinal>15</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled="yes" />
+      <column datatype="integer" name="[key_account]" role="dimension" type="ordinal" />
+      <column datatype="integer" name="[target_week]" role="dimension" type="ordinal" />
+      <column datatype="integer" name="[promo]" role="dimension" type="ordinal" />
+      <column datatype="integer" name="[lag]" role="dimension" type="ordinal" />
+      <column datatype="integer" name="[step_order]" role="dimension" type="ordinal" />
+      <column datatype="integer" name="[creation_week]" role="dimension" type="ordinal" />
+      <column caption="WMAPE" datatype="real" default-format="p0.00%" name="[Calculation_0123113585823831508]" role="measure" type="quantitative">
+        <calculation class="tableau" formula="SUM([abs_error]) / SUM([actual])" />
+      </column>
+      <column caption="Bias %" datatype="real" default-format="p0.00%" name="[Calculation_0257795189880646561]" role="measure" type="quantitative">
+        <calculation class="tableau" formula="SUM([error]) / SUM([actual])" />
+      </column>
+      <column caption="FVA vs Prior Step" datatype="real" default-format="p0.00%" name="[Calculation_1024578375720621638]" role="measure" type="quantitative">
+        <calculation class="tableau" formula="(SUM([prior_abs_error]) - SUM([abs_error])) / SUM([actual])" />
+      </column>
+      <column caption="FVA vs Naive" datatype="real" default-format="p0.00%" name="[Calculation_0965840235006605649]" role="measure" type="quantitative">
+        <calculation class="tableau" formula="(SUM([naive_abs_error]) - SUM([abs_error])) / SUM([actual])" />
+      </column>
+    </datasource>
+    <datasource caption="stairstep_summary" inline="true" name="federated.2d44580d4e3a45bb8a58a2ac635b30" version="18.1">
+      <connection class="federated">
+        <named-connections>
+          <named-connection caption="data" name="textscan.2d44580d4e3a45bb8a58a2ac635b30">
+            <connection class="textscan" directory="data" filename="stairstep_summary.csv" password="" server="" />
+          </named-connection>
+        </named-connections>
+        <relation connection="textscan.2d44580d4e3a45bb8a58a2ac635b30" name="stairstep_summary.csv" table="[stairstep_summary#csv]" type="table">
+          <columns character-set="UTF-8" header="yes" locale="en_US" separator=",">
+            <column datatype="integer" name="lag" ordinal="0" />
+            <column datatype="string" name="scope" ordinal="1" />
+            <column datatype="string" name="family" ordinal="2" />
+            <column datatype="string" name="customer" ordinal="3" />
+            <column datatype="string" name="step" ordinal="4" />
+            <column datatype="integer" name="step_order" ordinal="5" />
+            <column datatype="real" name="wmape" ordinal="6" />
+            <column datatype="real" name="bias" ordinal="7" />
+            <column datatype="real" name="fva_vs_prior" ordinal="8" />
+            <column datatype="real" name="fva_vs_prior_lo" ordinal="9" />
+            <column datatype="real" name="fva_vs_prior_hi" ordinal="10" />
+            <column datatype="real" name="fva_vs_naive" ordinal="11" />
+            <column datatype="real" name="fva_vs_naive_lo" ordinal="12" />
+            <column datatype="real" name="fva_vs_naive_hi" ordinal="13" />
+            <column datatype="string" name="verdict" ordinal="14" />
+            <column datatype="integer" name="wmape_rank" ordinal="15" />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class="column">
+            <remote-name>lag</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[lag]</local-name>
+            <parent-name>[stairstep_summary.csv]</parent-name>
+            <remote-alias>lag</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>scope</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[scope]</local-name>
+            <parent-name>[stairstep_summary.csv]</parent-name>
+            <remote-alias>scope</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>family</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[family]</local-name>
+            <parent-name>[stairstep_summary.csv]</parent-name>
+            <remote-alias>family</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>customer</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[customer]</local-name>
+            <parent-name>[stairstep_summary.csv]</parent-name>
+            <remote-alias>customer</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>step</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[step]</local-name>
+            <parent-name>[stairstep_summary.csv]</parent-name>
+            <remote-alias>step</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>step_order</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[step_order]</local-name>
+            <parent-name>[stairstep_summary.csv]</parent-name>
+            <remote-alias>step_order</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>wmape</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[wmape]</local-name>
+            <parent-name>[stairstep_summary.csv]</parent-name>
+            <remote-alias>wmape</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>bias</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[bias]</local-name>
+            <parent-name>[stairstep_summary.csv]</parent-name>
+            <remote-alias>bias</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>fva_vs_prior</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[fva_vs_prior]</local-name>
+            <parent-name>[stairstep_summary.csv]</parent-name>
+            <remote-alias>fva_vs_prior</remote-alias>
+            <ordinal>8</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>fva_vs_prior_lo</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[fva_vs_prior_lo]</local-name>
+            <parent-name>[stairstep_summary.csv]</parent-name>
+            <remote-alias>fva_vs_prior_lo</remote-alias>
+            <ordinal>9</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>fva_vs_prior_hi</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[fva_vs_prior_hi]</local-name>
+            <parent-name>[stairstep_summary.csv]</parent-name>
+            <remote-alias>fva_vs_prior_hi</remote-alias>
+            <ordinal>10</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>fva_vs_naive</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[fva_vs_naive]</local-name>
+            <parent-name>[stairstep_summary.csv]</parent-name>
+            <remote-alias>fva_vs_naive</remote-alias>
+            <ordinal>11</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>fva_vs_naive_lo</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[fva_vs_naive_lo]</local-name>
+            <parent-name>[stairstep_summary.csv]</parent-name>
+            <remote-alias>fva_vs_naive_lo</remote-alias>
+            <ordinal>12</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>fva_vs_naive_hi</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[fva_vs_naive_hi]</local-name>
+            <parent-name>[stairstep_summary.csv]</parent-name>
+            <remote-alias>fva_vs_naive_hi</remote-alias>
+            <ordinal>13</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>verdict</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[verdict]</local-name>
+            <parent-name>[stairstep_summary.csv]</parent-name>
+            <remote-alias>verdict</remote-alias>
+            <ordinal>14</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>wmape_rank</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[wmape_rank]</local-name>
+            <parent-name>[stairstep_summary.csv]</parent-name>
+            <remote-alias>wmape_rank</remote-alias>
+            <ordinal>15</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled="yes" />
+      <column datatype="integer" name="[lag]" role="dimension" type="ordinal" />
+      <column datatype="integer" name="[step_order]" role="dimension" type="ordinal" />
+      <column datatype="integer" name="[wmape_rank]" role="dimension" type="ordinal" />
+    </datasource>
+    <datasource caption="override_log" inline="true" name="federated.38eca959b2f0db8b5ca0ce2630a108" version="18.1">
+      <connection class="federated">
+        <named-connections>
+          <named-connection caption="data" name="textscan.38eca959b2f0db8b5ca0ce2630a108">
+            <connection class="textscan" directory="data" filename="override_log.csv" password="" server="" />
+          </named-connection>
+        </named-connections>
+        <relation connection="textscan.38eca959b2f0db8b5ca0ce2630a108" name="override_log.csv" table="[override_log#csv]" type="table">
+          <columns character-set="UTF-8" header="yes" locale="en_US" separator=",">
+            <column datatype="integer" name="lag" ordinal="0" />
+            <column datatype="string" name="sku" ordinal="1" />
+            <column datatype="string" name="family" ordinal="2" />
+            <column datatype="string" name="customer" ordinal="3" />
+            <column datatype="integer" name="key_account" ordinal="4" />
+            <column datatype="integer" name="target_week" ordinal="5" />
+            <column datatype="integer" name="promo" ordinal="6" />
+            <column datatype="real" name="planner" ordinal="7" />
+            <column datatype="real" name="sales" ordinal="8" />
+            <column datatype="real" name="consensus" ordinal="9" />
+            <column datatype="real" name="actual" ordinal="10" />
+            <column datatype="string" name="direction" ordinal="11" />
+            <column datatype="real" name="pct_change" ordinal="12" />
+            <column datatype="string" name="size_class" ordinal="13" />
+            <column datatype="integer" name="moved_toward_actual" ordinal="14" />
+            <column datatype="real" name="planner_abs_error" ordinal="15" />
+            <column datatype="real" name="sales_abs_error" ordinal="16" />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class="column">
+            <remote-name>lag</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[lag]</local-name>
+            <parent-name>[override_log.csv]</parent-name>
+            <remote-alias>lag</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>sku</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[sku]</local-name>
+            <parent-name>[override_log.csv]</parent-name>
+            <remote-alias>sku</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>family</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[family]</local-name>
+            <parent-name>[override_log.csv]</parent-name>
+            <remote-alias>family</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>customer</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[customer]</local-name>
+            <parent-name>[override_log.csv]</parent-name>
+            <remote-alias>customer</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>key_account</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[key_account]</local-name>
+            <parent-name>[override_log.csv]</parent-name>
+            <remote-alias>key_account</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>target_week</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[target_week]</local-name>
+            <parent-name>[override_log.csv]</parent-name>
+            <remote-alias>target_week</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>promo</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[promo]</local-name>
+            <parent-name>[override_log.csv]</parent-name>
+            <remote-alias>promo</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>planner</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[planner]</local-name>
+            <parent-name>[override_log.csv]</parent-name>
+            <remote-alias>planner</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>sales</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[sales]</local-name>
+            <parent-name>[override_log.csv]</parent-name>
+            <remote-alias>sales</remote-alias>
+            <ordinal>8</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>consensus</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[consensus]</local-name>
+            <parent-name>[override_log.csv]</parent-name>
+            <remote-alias>consensus</remote-alias>
+            <ordinal>9</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>actual</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[actual]</local-name>
+            <parent-name>[override_log.csv]</parent-name>
+            <remote-alias>actual</remote-alias>
+            <ordinal>10</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>direction</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[direction]</local-name>
+            <parent-name>[override_log.csv]</parent-name>
+            <remote-alias>direction</remote-alias>
+            <ordinal>11</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>pct_change</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[pct_change]</local-name>
+            <parent-name>[override_log.csv]</parent-name>
+            <remote-alias>pct_change</remote-alias>
+            <ordinal>12</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>size_class</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[size_class]</local-name>
+            <parent-name>[override_log.csv]</parent-name>
+            <remote-alias>size_class</remote-alias>
+            <ordinal>13</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>moved_toward_actual</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[moved_toward_actual]</local-name>
+            <parent-name>[override_log.csv]</parent-name>
+            <remote-alias>moved_toward_actual</remote-alias>
+            <ordinal>14</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>planner_abs_error</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[planner_abs_error]</local-name>
+            <parent-name>[override_log.csv]</parent-name>
+            <remote-alias>planner_abs_error</remote-alias>
+            <ordinal>15</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>sales_abs_error</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[sales_abs_error]</local-name>
+            <parent-name>[override_log.csv]</parent-name>
+            <remote-alias>sales_abs_error</remote-alias>
+            <ordinal>16</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled="yes" />
+      <column datatype="integer" name="[lag]" role="dimension" type="ordinal" />
+      <column datatype="integer" name="[key_account]" role="dimension" type="ordinal" />
+      <column datatype="integer" name="[target_week]" role="dimension" type="ordinal" />
+      <column datatype="integer" name="[promo]" role="dimension" type="ordinal" />
+      <column caption="Override Hit Rate" datatype="real" default-format="p0.00%" name="[Calculation_1091613768183267083]" role="measure" type="quantitative">
+        <calculation class="tableau" formula="SUM([moved_toward_actual]) / COUNT([moved_toward_actual])" />
+      </column>
+    </datasource>
+  </datasources>
+  <worksheets>
+    <worksheet name="Stairstep">
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="stairstep_summary" name="federated.2d44580d4e3a45bb8a58a2ac635b30" />
+          </datasources>
+          <datasource-dependencies datasource="federated.2d44580d4e3a45bb8a58a2ac635b30">
+            <column datatype="string" name="[step]" role="dimension" type="nominal" />
+            <column datatype="real" name="[fva_vs_prior]" role="measure" type="quantitative" />
+            <column datatype="real" name="[fva_vs_prior_lo]" role="measure" type="quantitative" />
+            <column datatype="real" name="[fva_vs_prior_hi]" role="measure" type="quantitative" />
+            <column datatype="string" name="[verdict]" role="dimension" type="nominal" />
+            <column datatype="integer" name="[step_order]" role="dimension" type="ordinal" />
+            <column datatype="integer" name="[lag]" role="dimension" type="ordinal" />
+            <column datatype="string" name="[scope]" role="dimension" type="nominal" />
+            <column-instance column="[step]" derivation="None" name="[none:step:nk]" pivot="key" type="nominal" />
+            <column-instance column="[fva_vs_prior]" derivation="Sum" name="[sum:fva_vs_prior:qk]" pivot="key" type="quantitative" />
+            <column-instance column="[fva_vs_prior_lo]" derivation="Sum" name="[sum:fva_vs_prior_lo:qk]" pivot="key" type="quantitative" />
+            <column-instance column="[fva_vs_prior_hi]" derivation="Sum" name="[sum:fva_vs_prior_hi:qk]" pivot="key" type="quantitative" />
+            <column-instance column="[verdict]" derivation="None" name="[none:verdict:nk]" pivot="key" type="nominal" />
+            <column-instance column="[step_order]" derivation="Min" name="[min:step_order:qk]" pivot="key" type="quantitative" />
+            <column-instance column="[lag]" derivation="None" name="[none:lag:ok]" pivot="key" type="ordinal" />
+            <column-instance column="[scope]" derivation="None" name="[none:scope:nk]" pivot="key" type="nominal" />
+          </datasource-dependencies>
+          <filter class="categorical" column="[federated.2d44580d4e3a45bb8a58a2ac635b30].[none:lag:ok]">
+            <groupfilter function="member" level="[none:lag:ok]" member="2" />
+          </filter>
+          <filter class="categorical" column="[federated.2d44580d4e3a45bb8a58a2ac635b30].[none:scope:nk]">
+            <groupfilter function="member" level="[none:scope:nk]" member="&quot;overall&quot;" />
+          </filter>
+          <slices>
+            <column>[federated.2d44580d4e3a45bb8a58a2ac635b30].[none:lag:ok]</column>
+            <column>[federated.2d44580d4e3a45bb8a58a2ac635b30].[none:scope:nk]</column>
+          </slices>
+          <computed-sort column="[federated.2d44580d4e3a45bb8a58a2ac635b30].[none:step:nk]" direction="ASC" using="[federated.2d44580d4e3a45bb8a58a2ac635b30].[min:step_order:qk]" />
+          <aggregation value="true" />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow" y-axis-name="[federated.2d44580d4e3a45bb8a58a2ac635b30].[sum:fva_vs_prior:qk]">
+            <view>
+              <breakdown value="auto" />
+            </view>
+            <mark class="Bar" />
+            <encodings>
+              <color column="[federated.2d44580d4e3a45bb8a58a2ac635b30].[none:verdict:nk]" />
+              <text column="[federated.2d44580d4e3a45bb8a58a2ac635b30].[none:verdict:nk]" />
+            </encodings>
+          </pane>
+          <pane selection-relaxation-option="selection-relaxation-allow" y-axis-name="[federated.2d44580d4e3a45bb8a58a2ac635b30].[sum:fva_vs_prior_lo:qk]">
+            <view>
+              <breakdown value="auto" />
+            </view>
+            <mark class="Circle" />
+            <encodings />
+          </pane>
+          <pane selection-relaxation-option="selection-relaxation-allow" y-axis-name="[federated.2d44580d4e3a45bb8a58a2ac635b30].[sum:fva_vs_prior_hi:qk]">
+            <view>
+              <breakdown value="auto" />
+            </view>
+            <mark class="Circle" />
+            <encodings />
+          </pane>
+        </panes>
+        <rows>([federated.2d44580d4e3a45bb8a58a2ac635b30].[sum:fva_vs_prior:qk] + [federated.2d44580d4e3a45bb8a58a2ac635b30].[sum:fva_vs_prior_lo:qk] + [federated.2d44580d4e3a45bb8a58a2ac635b30].[sum:fva_vs_prior_hi:qk])</rows>
+        <cols>[federated.2d44580d4e3a45bb8a58a2ac635b30].[none:step:nk]</cols>
+      </table>
+    </worksheet>
+    <worksheet name="FVA by Family">
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="forecast_eval" name="federated.b8ada255d3418a5e1bb93a45f6178c" />
+          </datasources>
+          <datasource-dependencies datasource="federated.b8ada255d3418a5e1bb93a45f6178c">
+            <column datatype="string" name="[step]" role="dimension" type="nominal" />
+            <column datatype="string" name="[family]" role="dimension" type="nominal" />
+            <column caption="FVA vs Prior Step" datatype="real" default-format="p0.00%" name="[Calculation_1024578375720621638]" role="measure" type="quantitative">
+              <calculation class="tableau" formula="(SUM([prior_abs_error]) - SUM([abs_error])) / SUM([actual])" />
+            </column>
+            <column caption="WMAPE" datatype="real" default-format="p0.00%" name="[Calculation_0123113585823831508]" role="measure" type="quantitative">
+              <calculation class="tableau" formula="SUM([abs_error]) / SUM([actual])" />
+            </column>
+            <column caption="Bias %" datatype="real" default-format="p0.00%" name="[Calculation_0257795189880646561]" role="measure" type="quantitative">
+              <calculation class="tableau" formula="SUM([error]) / SUM([actual])" />
+            </column>
+            <column caption="FVA vs Naive" datatype="real" default-format="p0.00%" name="[Calculation_0965840235006605649]" role="measure" type="quantitative">
+              <calculation class="tableau" formula="(SUM([naive_abs_error]) - SUM([abs_error])) / SUM([actual])" />
+            </column>
+            <column datatype="integer" name="[step_order]" role="dimension" type="ordinal" />
+            <column datatype="integer" name="[lag]" role="dimension" type="ordinal" />
+            <column-instance column="[step]" derivation="None" name="[none:step:nk]" pivot="key" type="nominal" />
+            <column-instance column="[family]" derivation="None" name="[none:family:nk]" pivot="key" type="nominal" />
+            <column-instance column="[Calculation_1024578375720621638]" derivation="User" name="[usr:Calculation_1024578375720621638:qk]" pivot="key" type="quantitative" />
+            <column-instance column="[Calculation_0123113585823831508]" derivation="User" name="[usr:Calculation_0123113585823831508:qk]" pivot="key" type="quantitative" />
+            <column-instance column="[Calculation_0257795189880646561]" derivation="User" name="[usr:Calculation_0257795189880646561:qk]" pivot="key" type="quantitative" />
+            <column-instance column="[Calculation_0965840235006605649]" derivation="User" name="[usr:Calculation_0965840235006605649:qk]" pivot="key" type="quantitative" />
+            <column-instance column="[step_order]" derivation="Min" name="[min:step_order:qk]" pivot="key" type="quantitative" />
+            <column-instance column="[lag]" derivation="None" name="[none:lag:ok]" pivot="key" type="ordinal" />
+          </datasource-dependencies>
+          <filter class="categorical" column="[federated.b8ada255d3418a5e1bb93a45f6178c].[none:lag:ok]">
+            <groupfilter function="member" level="[none:lag:ok]" member="2" />
+          </filter>
+          <slices>
+            <column>[federated.b8ada255d3418a5e1bb93a45f6178c].[none:lag:ok]</column>
+          </slices>
+          <computed-sort column="[federated.b8ada255d3418a5e1bb93a45f6178c].[none:step:nk]" direction="ASC" using="[federated.b8ada255d3418a5e1bb93a45f6178c].[min:step_order:qk]" />
+          <aggregation value="true" />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view>
+              <breakdown value="auto" />
+            </view>
+            <mark class="Square" />
+            <encodings>
+              <color column="[federated.b8ada255d3418a5e1bb93a45f6178c].[usr:Calculation_1024578375720621638:qk]" />
+              <text column="[federated.b8ada255d3418a5e1bb93a45f6178c].[usr:Calculation_0123113585823831508:qk]" />
+              <tooltip column="[federated.b8ada255d3418a5e1bb93a45f6178c].[usr:Calculation_0257795189880646561:qk]" />
+              <tooltip column="[federated.b8ada255d3418a5e1bb93a45f6178c].[usr:Calculation_0965840235006605649:qk]" />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>[federated.b8ada255d3418a5e1bb93a45f6178c].[none:family:nk]</rows>
+        <cols>[federated.b8ada255d3418a5e1bb93a45f6178c].[none:step:nk]</cols>
+      </table>
+    </worksheet>
+    <worksheet name="Override Direction">
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="override_log" name="federated.38eca959b2f0db8b5ca0ce2630a108" />
+          </datasources>
+          <datasource-dependencies datasource="federated.38eca959b2f0db8b5ca0ce2630a108">
+            <column datatype="string" name="[direction]" role="dimension" type="nominal" />
+            <column caption="Override Hit Rate" datatype="real" default-format="p0.00%" name="[Calculation_1091613768183267083]" role="measure" type="quantitative">
+              <calculation class="tableau" formula="SUM([moved_toward_actual]) / COUNT([moved_toward_actual])" />
+            </column>
+            <column datatype="string" name="[size_class]" role="dimension" type="nominal" />
+            <column datatype="integer" name="[lag]" role="dimension" type="ordinal" />
+            <column-instance column="[direction]" derivation="None" name="[none:direction:nk]" pivot="key" type="nominal" />
+            <column-instance column="[Calculation_1091613768183267083]" derivation="User" name="[usr:Calculation_1091613768183267083:qk]" pivot="key" type="quantitative" />
+            <column-instance column="[size_class]" derivation="None" name="[none:size_class:nk]" pivot="key" type="nominal" />
+            <column-instance column="[lag]" derivation="None" name="[none:lag:ok]" pivot="key" type="ordinal" />
+          </datasource-dependencies>
+          <filter class="categorical" column="[federated.38eca959b2f0db8b5ca0ce2630a108].[none:lag:ok]">
+            <groupfilter function="member" level="[none:lag:ok]" member="2" />
+          </filter>
+          <slices>
+            <column>[federated.38eca959b2f0db8b5ca0ce2630a108].[none:lag:ok]</column>
+          </slices>
+          <aggregation value="true" />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view>
+              <breakdown value="auto" />
+            </view>
+            <mark class="Bar" />
+            <encodings>
+              <color column="[federated.38eca959b2f0db8b5ca0ce2630a108].[none:size_class:nk]" />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>[federated.38eca959b2f0db8b5ca0ce2630a108].[usr:Calculation_1091613768183267083:qk]</rows>
+        <cols>[federated.38eca959b2f0db8b5ca0ce2630a108].[none:direction:nk]</cols>
+      </table>
+    </worksheet>
+    <worksheet name="Lag Sensitivity">
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="stairstep_summary" name="federated.2d44580d4e3a45bb8a58a2ac635b30" />
+          </datasources>
+          <datasource-dependencies datasource="federated.2d44580d4e3a45bb8a58a2ac635b30">
+            <column datatype="integer" name="[lag]" role="dimension" type="ordinal" />
+            <column datatype="real" name="[wmape]" role="measure" type="quantitative" />
+            <column datatype="string" name="[step]" role="dimension" type="nominal" />
+            <column datatype="integer" name="[wmape_rank]" role="dimension" type="ordinal" />
+            <column datatype="string" name="[scope]" role="dimension" type="nominal" />
+            <column-instance column="[lag]" derivation="None" name="[none:lag:ok]" pivot="key" type="ordinal" />
+            <column-instance column="[wmape]" derivation="Sum" name="[sum:wmape:qk]" pivot="key" type="quantitative" />
+            <column-instance column="[step]" derivation="None" name="[none:step:nk]" pivot="key" type="nominal" />
+            <column-instance column="[wmape_rank]" derivation="None" name="[none:wmape_rank:ok]" pivot="key" type="ordinal" />
+            <column-instance column="[scope]" derivation="None" name="[none:scope:nk]" pivot="key" type="nominal" />
+          </datasource-dependencies>
+          <filter class="categorical" column="[federated.2d44580d4e3a45bb8a58a2ac635b30].[none:scope:nk]">
+            <groupfilter function="member" level="[none:scope:nk]" member="&quot;overall&quot;" />
+          </filter>
+          <slices>
+            <column>[federated.2d44580d4e3a45bb8a58a2ac635b30].[none:scope:nk]</column>
+          </slices>
+          <aggregation value="true" />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view>
+              <breakdown value="auto" />
+            </view>
+            <mark class="Line" />
+            <encodings>
+              <color column="[federated.2d44580d4e3a45bb8a58a2ac635b30].[none:step:nk]" />
+              <text column="[federated.2d44580d4e3a45bb8a58a2ac635b30].[none:wmape_rank:ok]" />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>[federated.2d44580d4e3a45bb8a58a2ac635b30].[sum:wmape:qk]</rows>
+        <cols>[federated.2d44580d4e3a45bb8a58a2ac635b30].[none:lag:ok]</cols>
+      </table>
+    </worksheet>
+  </worksheets>
+  <dashboards>
+    <dashboard name="Forecast Value Added">
+      <style />
+      <size maxheight="900" maxwidth="1400" minheight="900" minwidth="1400" sizing-mode="fixed" />
+      <zones>
+        <zone h="100000" id="4" w="100000" x="0" y="0" type-v2="layout-basic">
+          <zone h="49000" id="5" param="horz" w="98000" x="1000" y="1000" type-v2="layout-flow">
+            <zone h="100000" id="6" name="Stairstep" w="49000" x="0" y="0" />
+            <zone h="100000" id="7" name="FVA by Family" w="49000" x="49000" y="0" />
+          </zone>
+          <zone h="49000" id="8" param="horz" w="98000" x="1000" y="50000" type-v2="layout-flow">
+            <zone h="100000" id="9" name="Override Direction" w="49000" x="0" y="0" />
+            <zone h="100000" id="10" name="Lag Sensitivity" w="49000" x="49000" y="0" />
+          </zone>
+        </zone>
+      </zones>
+    </dashboard>
+  </dashboards>
+  <windows source-height="30">
+    <window class="worksheet" name="Stairstep">
+      <cards>
+        <edge name="left">
+          <strip size="160">
+            <card type="pages" />
+            <card type="filters" />
+            <card type="marks" />
+          </strip>
+        </edge>
+        <edge name="top">
+          <strip size="2147483647">
+            <card type="columns" />
+          </strip>
+          <strip size="2147483647">
+            <card type="rows" />
+          </strip>
+          <strip size="2147483647">
+            <card type="title" />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint />
+    </window>
+    <window class="worksheet" name="FVA by Family">
+      <cards>
+        <edge name="left">
+          <strip size="160">
+            <card type="pages" />
+            <card type="filters" />
+            <card type="marks" />
+          </strip>
+        </edge>
+        <edge name="top">
+          <strip size="2147483647">
+            <card type="columns" />
+          </strip>
+          <strip size="2147483647">
+            <card type="rows" />
+          </strip>
+          <strip size="2147483647">
+            <card type="title" />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint />
+    </window>
+    <window class="worksheet" name="Override Direction">
+      <cards>
+        <edge name="left">
+          <strip size="160">
+            <card type="pages" />
+            <card type="filters" />
+            <card type="marks" />
+          </strip>
+        </edge>
+        <edge name="top">
+          <strip size="2147483647">
+            <card type="columns" />
+          </strip>
+          <strip size="2147483647">
+            <card type="rows" />
+          </strip>
+          <strip size="2147483647">
+            <card type="title" />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint />
+    </window>
+    <window class="worksheet" name="Lag Sensitivity">
+      <cards>
+        <edge name="left">
+          <strip size="160">
+            <card type="pages" />
+            <card type="filters" />
+            <card type="marks" />
+          </strip>
+        </edge>
+        <edge name="top">
+          <strip size="2147483647">
+            <card type="columns" />
+          </strip>
+          <strip size="2147483647">
+            <card type="rows" />
+          </strip>
+          <strip size="2147483647">
+            <card type="title" />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint />
+    </window>
+    <window class="dashboard" maximized="true" name="Forecast Value Added">
+      <viewpoints>
+        <viewpoint name="Stairstep" />
+        <viewpoint name="FVA by Family" />
+        <viewpoint name="Override Direction" />
+        <viewpoint name="Lag Sensitivity" />
+      </viewpoints>
+      <active id="-1" />
+    </window>
+  </windows>
+</workbook>
